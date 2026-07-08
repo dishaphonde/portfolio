@@ -6,6 +6,7 @@ import Projects from './components/Projects'
 import Skills from './components/Skills'
 import Experience from './components/Experience'
 import Education from './components/Education'
+import Contact from './components/Contact'
 // import VoiceAssistant from './components/VoiceAssistant'
 
 function App() {
@@ -62,16 +63,10 @@ function App() {
         <Projects />
         <Skills />
 
-        <footer id="contact" className="py-24 border-t border-white/5">
+        <Contact />
+
+        <footer className="py-8 border-t border-white/5">
           <div className="container mx-auto px-6 text-center">
-            <h2 className="text-4xl md:text-6xl font-display font-bold mb-12">Let's build something <span className="text-gradient">Legendary.</span></h2>
-            <div className="flex flex-wrap justify-center gap-8 mb-16">
-              <a href="mailto:phondedisha@gmail.com" className="text-2xl hover:text-accent transition-colors">phondedisha@gmail.com</a>
-              <div className="flex gap-6 items-center">
-                <a href="https://www.linkedin.com/in/disha-phonde-24108531b" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors underline decoration-accent/30 underline-offset-4">LinkedIn</a>
-                <a href="https://github.com/dishaphonde" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors underline decoration-accent/30 underline-offset-4">GitHub</a>
-              </div>
-            </div>
             <p className="text-gray-600 text-sm">© 2026 Disha Phonde. Built with React & Tailwind</p>
           </div>
         </footer>
