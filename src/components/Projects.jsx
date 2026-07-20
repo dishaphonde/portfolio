@@ -31,7 +31,8 @@ const projects = [
         title: "Digital Marketing Agency Website",
         description: "Modern responsive website for a digital marketing agency featuring service showcases, lead generation, contact forms, and SEO-optimized design.",
         tags: ["React", "JavaScript", "Tailwind CSS", "Node.js", "EmailJS", "Vercel"],
-        link: "#"
+        link: "https://ksdigital-ecru.vercel.app/",
+        github: "https://github.com/dishaphonde/ksdigital"
     }
 ]
 
@@ -54,8 +55,13 @@ const ProjectCard = ({ project, index }) => {
                         <Layers size={24} />
                     </div>
                     <div className="flex gap-4">
+                        {project.github && (
+                            <a href={project.github} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors">
+                                <Github size={20} />
+                            </a>
+                        )}
                         {project.link && project.link !== "#" && (
-                            <a href={project.link} className="text-gray-400 hover:text-white transition-colors">
+                            <a href={project.link} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors">
                                 <ExternalLink size={20} />
                             </a>
                         )}
